@@ -7,7 +7,7 @@ A Python research portfolio for evaluating electricity-demand forecasts with exp
 
 **Project supervisor: Dr Zohreh Kaheh. Original undergraduate researcher: Lei Xing.** The project grew from supervised work in which Dr Kaheh taught the concepts and methodology, guided the initial implementation and helped develop and validate the code. See [AUTHORS.md](AUTHORS.md) for contributions.
 
-This portfolio edition is a revised implementation with a narrower, documented scope. It is not an exact reproduction of the experiments or numerical results in the related publication. It contains source code, tests and original software documentation. Research manuscripts, the student report, raw datasets and trained models are not distributed.
+This edition develops the supervised research into a Python benchmark with a defined experimental scope. It includes source code, tests and software documentation. The related publication and this software edition use distinct experimental configurations; see [Methods](docs/METHODS.md) for the scope of this implementation. Research manuscripts, the student report, raw datasets and trained models are not distributed.
 
 ## What this repository demonstrates
 
@@ -105,3 +105,4 @@ Related publication: Xing, L., and Kaheh, Z. (2026). *Fair Benchmarking in Short
 ## Rights
 
 No open-source software license has been assigned. See [RIGHTS.md](RIGHTS.md). Third-party data and dependencies have their own terms. Public visibility and a citation request do not grant additional reuse permissions.
+

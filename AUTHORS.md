@@ -6,6 +6,7 @@
 
 ## Portfolio edition
 
-The public Python modules are a new, substantially revised implementation prepared from the supplied project materials with AI assistance at Dr Kaheh's request. They reorganise and narrow the experimental scope, replace the data-loading and preprocessing workflow, and add regression tests and execution documentation. They should not be attributed as Lei Xing's unchanged original code or as an independently authored project by the supervisor alone.
+This Python edition builds on the supervised project through a substantially revised implementation. It defines a narrower experimental scope, updates data loading and preprocessing, and adds regression tests and execution documentation. The original research and subsequent software development are reflected in the contributor roles above.
 
 The archived article is the source for the research contribution statement: [Xing and Kaheh, 2026](https://doi.org/10.1049/aie2.70011). The student report and article PDFs are excluded from this repository.
+
