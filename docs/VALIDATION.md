@@ -1,6 +1,6 @@
 # Verification record
 
-Verification date: 13 October 2026. This record describes local execution of the portfolio edition; it is not a certification of the article's results.
+Verification date: 13 October 2026. This record covers local execution of the published portfolio edition; independent certification of the article's results is outside its scope.
 
 ## Automated tests
 
@@ -24,9 +24,9 @@ The run completed for all nine predictors: persistence, two seasonal baselines, 
 
 Research observations, predictions, model scores and input hashes remain in the private verification workspace and are not distributed with the repository. The software regenerates its own local run records when executed with corresponding inputs.
 
-## Environment and remaining scope
+## Published verification scope and environment
 
-Verification used Python 3.12.14 on Linux x86-64 CPU with the package versions pinned in `requirements.txt`. Windows and macOS execution have not been verified; the requirements select the PyTorch CPU wheel distribution.
+Verification used Python 3.12.14 on Linux x86-64 CPU with the package versions pinned in `requirements.txt`. Windows and macOS verification are outside this documented scope; the requirements select the PyTorch CPU wheel distribution.
 
 The CI-equivalent one-epoch synthetic command also completed in the fresh environment. `CITATION.cff` passed the Citation File Format 1.2.0 schema validator. Relative documentation links and the 18-file distribution were checked; no raw CSVs, PDFs, generated models, personal machine paths or common credential patterns were found.
 

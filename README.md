@@ -70,16 +70,16 @@ Each run requires a new output directory and produces:
 
 These outputs stay local. The repository does not include numerical results from the supplied research files.
 
-## Data handling and limitations
+## Scope of the published version and data handling
 
 - Legacy EIA exports contain several authorities. They are never concatenated into a single load trajectory or implicitly summed.
-- Only dates containing exactly hours 1–24 for the selected authority are accepted. A 23-hour or 25-hour day is excluded in full. The complete hourly grid is retained with missing values, and any affected forecasting window is excluded. This conservative policy avoids guessing how legacy daylight-saving rows map to UTC; it does not provide a full DST reconstruction.
+- Only dates containing exactly hours 1–24 for the selected authority are accepted. A 23-hour or 25-hour day is excluded in full. The complete hourly grid is retained with missing values, and any affected forecasting window is excluded. This conservative policy avoids guessing how legacy daylight-saving rows map to UTC; full DST reconstruction is outside this edition's scope.
 - Timestamps label the start of local hourly intervals and are timezone-naive. The input `Hour` is treated as a one-based hour-ending label on accepted 24-hour dates. Do not combine authorities or weather feeds using these labels without verified timezone metadata.
 - Missing, non-finite, negative or above-bound demand is marked missing, never silently clipped or imputed. Targets are unsmoothed observed demand.
 - Weather and IPMAN files are not used in this edition. Their geographic/timezone alignment and historical publication availability must be established before inclusion.
-- Evaluation is rolling and retrospective: observations preceding each target are assumed available. It is not a fixed-origin day-ahead forecast or a simulation of EIA reporting latency.
+- Evaluation is rolling and retrospective: observations preceding each target are assumed available. Fixed-origin day-ahead forecasting and simulation of EIA reporting latency are outside this edition's scope.
 - The neural models are compact portfolio implementations. Transformer and LSTM results depend on training budget and representation. Temporal Fusion Transformer and the legacy R pipeline are outside the verified scope of this edition.
-- Local execution and automated tests do not establish production readiness or validate the published research results.
+- The published verification covers local execution and automated tests. Production-readiness assessment and independent validation of the related article's results are outside that scope.
 
 See [METHODS.md](docs/METHODS.md) and [VALIDATION.md](docs/VALIDATION.md) for the precise implementation and verification scope.
 
@@ -100,7 +100,7 @@ The archive contains exactly the 18 tracked files at release commit `416c34e4304
 
 Related publication: Xing, L., and Kaheh, Z. (2026). *Fair Benchmarking in Short-Term Load Forecasting*. Artificial Intelligence for Engineering. [doi:10.1049/aie2.70011](https://doi.org/10.1049/aie2.70011).
 
-**The article DOI and software DOI identify different works.** This software is a substantially revised portfolio implementation, not an exact reproduction of the article. Citation does not grant reuse permission; see [RIGHTS.md](RIGHTS.md).
+**The article DOI and software DOI identify different works.** This software is a substantially revised portfolio implementation with its own experimental configuration; exact article reproduction is outside this edition's scope. Citation does not grant reuse permission; see [RIGHTS.md](RIGHTS.md).
 
 ## Rights
 
