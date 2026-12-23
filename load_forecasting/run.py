@@ -91,7 +91,7 @@ def plot_demo(frame, destination):
 
 
 def main(argv=None):
-    parser = argparse.ArgumentParser(description="Supervised load forecasting portfolio benchmark")
+    parser = argparse.ArgumentParser(description="Compare hourly electricity-demand forecasts on common target hours")
     source = parser.add_mutually_exclusive_group(required=True)
     source.add_argument("--demo", action="store_true", help="Use clearly labelled artificial data")
     source.add_argument("--data-dir", type=Path, help="Local directory of legacy EIA*.csv inputs")

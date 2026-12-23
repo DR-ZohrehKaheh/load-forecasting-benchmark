@@ -1,6 +1,6 @@
 # Verification record
 
-Verification date: 13 October 2026. This record covers local execution of the published portfolio edition; independent certification of the article's results is outside its scope.
+On 13 October 2026 the Python benchmark was tested locally with the configuration below. The checks cover software execution. The article used a separate experimental design.
 
 ## Automated tests
 
@@ -10,7 +10,7 @@ The all-model test uses artificial data and checks that every prediction is fini
 
 ## Execution on supplied historical data
 
-The loader scanned all six supplied 2021–2023 EIA CSV files, containing 1,648,318 rows across authorities. The verification experiment explicitly selected PJM, with 26,280 input rows. This is an independently specified portfolio experiment; the source materials do not establish that it matches the published aggregation.
+The loader scanned all six supplied 2021–2023 EIA CSV files, containing 1,648,318 rows across authorities. The verification experiment explicitly selected PJM, with 26,280 input rows. The available documentation does not establish that the article used the same aggregation.
 
 Six non-24-hour dates were excluded in full. The resulting complete grid retained 147 missing entries, including excluded intervals and three missing/invalid values on accepted dates. Every affected 168-hour history was excluded from all models equally.
 

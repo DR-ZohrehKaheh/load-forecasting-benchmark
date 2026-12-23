@@ -4,7 +4,7 @@
 
 **Lei Xing — original undergraduate researcher.** Developed the initial student project under Dr Kaheh's supervision. The related article credits data collection, numerical simulations, discussion of results and manuscript writing.
 
-## Portfolio edition
+## Python benchmark
 
 This Python edition builds on the supervised project through a substantially revised implementation. It defines a narrower experimental scope, updates data loading and preprocessing, and adds regression tests and execution documentation. The original research and subsequent software development are reflected in the contributor roles above.
 

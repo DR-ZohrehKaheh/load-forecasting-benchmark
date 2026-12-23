@@ -34,8 +34,6 @@ Earlier historical-data execution is documented in [VALIDATION.md](VALIDATION.md
 
 Both DOI links were checked on 13 October 2026 and resolved to the correct Zenodo record. DataCite reported both identifiers as findable, with the correct authors, software version, custom rights statement and version/concept relationship.
 
-## Rights and future versions
+## Rights and versioning
 
-The archive uses the maintainer-approved custom rights statement **"No general software reuse licence — rights reserved"**, consistent with [RIGHTS.md](../RIGHTS.md). No general software reuse licence is granted.
-
-This record was deposited manually in the existing Zenodo account. Automatic GitHub archiving remains **off** to avoid applying a default reuse licence. For a subsequent release, use **New version** on this same Zenodo record, preserve the concept DOI, review the exact new source snapshot and rights metadata, and register a distinct version DOI. Do not create an unrelated duplicate record or move an existing release tag.
+The archived files use the custom statement **No general software reuse licence — rights reserved**. The [rights statement](../RIGHTS.md) describes the terms. The version DOI refers to the source snapshot listed above. Include a commit identifier for subsequent revisions.

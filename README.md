@@ -3,19 +3,11 @@
 [![Tests](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23335492.svg)](https://doi.org/10.5281/zenodo.23335492)
 
-A Python research portfolio for evaluating electricity-demand forecasts with explicit data checks, chronological validation and past-only features.
+This Python benchmark compares nine ways to forecast hourly electricity demand for one balancing authority. All predictors use the same target timestamps and can use observations only from before the target hour. The comparison asks whether tree ensembles or sequence models improve on persistence and daily or weekly seasonal forecasts.
 
-**Project supervisor: Dr Zohreh Kaheh. Original undergraduate researcher: Lei Xing.** The project grew from supervised work in which Dr Kaheh taught the concepts and methodology, guided the initial implementation and helped develop and validate the code. See [AUTHORS.md](AUTHORS.md) for contributions.
+Lei Xing wrote the original undergraduate project under Dr Zohreh Kaheh’s supervision. Dr Kaheh taught the methods and contributed to software development and validation. See [contributions](AUTHORS.md) and [methods](docs/METHODS.md) for the scope of this revised benchmark.
 
-This edition develops the supervised research into a Python benchmark with a defined experimental scope. It includes source code, tests and software documentation. The related publication and this software edition use distinct experimental configurations; see [Methods](docs/METHODS.md) for the scope of this implementation. Research manuscripts, the student report, raw datasets and trained models are not distributed.
-
-## What this repository demonstrates
-
-- Validating data from multiple balancing authorities and selecting one explicitly.
-- Building demand lags and rolling features using observations before each target.
-- Fitting preprocessing statistics on training data only.
-- Comparing statistical baselines, tree ensembles and neural sequence models on the same target timestamps.
-- Recording split boundaries, file hashes, configuration and package versions for each local run.
+[Run the synthetic demo](#quick-start-without-research-data) · [Use EIA data](#run-with-locally-held-eia-files) · [Validation record](docs/VALIDATION.md) · [Citation](#attribution-and-citation)
 
 ## Models and evaluation
 
@@ -28,7 +20,7 @@ This edition develops the supervised research into a Python benchmark with a def
 | LSTM with 24-hour and 168-hour histories | Ordered demand sequences; identical network architecture, different lookback |
 | Transformer with 24-hour history | Ordered demand sequence with positional encoding |
 
-All models are evaluated on a common set of targets with a complete preceding week. Default real-data partitions are training before 1 January 2023, validation from 1 January to 30 June 2023, and testing from 1 July 2023 onward. **Use only the supplied 2021–2023 files for that specific experiment.** Other files or split dates define a different experiment and are recorded in the run metadata.
+All models are evaluated on a common set of targets with a complete preceding week. Default real-data partitions are training before 1 January 2023, validation from 1 January to 30 June 2023, and testing from 1 July 2023 onward. The [data guide](data/README.md) describes the six 2021–2023 files used for this split. Run metadata record the files, split dates and package versions.
 
 MAE and RMSE are reported in the input demand unit, MW, alongside R². Neural early stopping uses validation loss; test results do not select epochs or model settings. Tree hyperparameters and ensemble weights are fixed. The models use different representations, so this is a comparison of complete forecasting pipelines, not a claim about intrinsic architectural superiority.
 
@@ -58,7 +50,7 @@ Place the six half-year electricity CSV files in `data/raw/`, following [the dat
 python -m load_forecasting.run --data-dir data/raw --authority PJM --validation-start 2023-01-01 --test-start 2023-07-01 --epochs 20 --trees 100 --output-dir outputs/pjm
 ```
 
-PJM is the authority used for local execution verification; it is not asserted to be the authority or aggregation used in the published study. The upper demand bound defaults to 1,000,000 MW and is configurable with `--max-demand-mw`. Review its suitability before using another series. No percentile threshold is inferred from the test data.
+The local verification used PJM. The original study may have used a different authority or aggregation. The upper demand bound defaults to 1,000,000 MW and is configurable with `--max-demand-mw`. Review its suitability before using another series. No percentile threshold is inferred from the test data.
 
 Each run requires a new output directory and produces:
 
@@ -78,7 +70,7 @@ These outputs stay local. The repository does not include numerical results from
 - Missing, non-finite, negative or above-bound demand is marked missing, never silently clipped or imputed. Targets are unsmoothed observed demand.
 - Weather and IPMAN files are not used in this edition. Their geographic/timezone alignment and historical publication availability must be established before inclusion.
 - Evaluation is rolling and retrospective: observations preceding each target are assumed available. Fixed-origin day-ahead forecasting and simulation of EIA reporting latency are outside this edition's scope.
-- The neural models are compact portfolio implementations. Transformer and LSTM results depend on training budget and representation. Temporal Fusion Transformer and the legacy R pipeline are outside the verified scope of this edition.
+- The LSTM and Transformer results depend on the input representation and training budget. Temporal Fusion Transformer and the legacy R pipeline are outside the verified scope of this edition.
 - The published verification covers local execution and automated tests. Production-readiness assessment and independent validation of the related article's results are outside that scope.
 
 See [METHODS.md](docs/METHODS.md) and [VALIDATION.md](docs/VALIDATION.md) for the precise implementation and verification scope.
@@ -100,7 +92,7 @@ The archive contains exactly the 18 tracked files at release commit `416c34e4304
 
 Related publication: Xing, L., and Kaheh, Z. (2026). *Fair Benchmarking in Short-Term Load Forecasting*. Artificial Intelligence for Engineering. [doi:10.1049/aie2.70011](https://doi.org/10.1049/aie2.70011).
 
-**The article DOI and software DOI identify different works.** This software is a substantially revised portfolio implementation with its own experimental configuration; exact article reproduction is outside this edition's scope. Citation does not grant reuse permission; see [RIGHTS.md](RIGHTS.md).
+Use the software DOI for this benchmark and the article DOI for the paper. The benchmark has its own data selection and experimental settings, so its outputs cannot be treated as a reproduction of the published results.
 
 ## Rights
 
