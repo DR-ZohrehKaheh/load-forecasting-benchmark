@@ -70,6 +70,7 @@ def load_eia(directory, authority, max_demand_mw=1_000_000):
     timestamp = accepted["date"] + pd.to_timedelta(accepted["Hour"] - 1, unit="h")
     end_label = frame["date"].max().strftime("%Y-%m-%d 23:00:00")
     index = pd.date_range(frame["date"].min(), end_label, freq="h")
+    # Reindex over the original date range so excluded days leave gaps in the hourly grid.
     series = pd.Series(demand.to_numpy(), index=timestamp).reindex(index)
     audit = {
         "input_rows_all_authorities": total,

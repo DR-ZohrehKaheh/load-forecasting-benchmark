@@ -27,6 +27,7 @@ def make_samples(series):
     if len(series) <= 168:
         raise ValueError("More than 168 hourly rows are required.")
     values = series.to_numpy()
+    # Each window holds 168 hourly inputs followed by the single target at its right edge.
     windows = np.lib.stride_tricks.sliding_window_view(values, 169)
     valid = np.isfinite(windows).all(axis=1)
     window = windows[valid]

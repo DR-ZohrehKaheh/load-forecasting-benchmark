@@ -18,6 +18,8 @@ LSTM and Transformer inputs contain only ordered past demand. Validation/test wi
 
 Feature standardisation and target scaling use training samples only. Neural histories use the training target mean and scale. All predictions are converted back to MW before evaluation; the target is never smoothed or replaced.
 
+For example, the first validation target can use observations from the end of training. The scalers remain fixed at their training values throughout validation and testing.
+
 ## Models
 
 Random Forest uses 100 trees, maximum depth 16 and minimum leaf size 3. LightGBM uses 100 estimators, learning rate 0.05 and 31 leaves. Both tree counts can be changed from the CLI. The ensemble is the arithmetic mean of their predictions.

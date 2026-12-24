@@ -82,6 +82,7 @@ def fit_network(kind, history, target, masks, scaler, epochs=20, seed=42):
         history_rows.append({"epoch": epoch, "train_mse_scaled": loss_total / len(dataset),
                              "validation_mse_scaled": validation_loss})
         if validation_loss < best:
+            # Copy the weights now so later optimizer steps cannot alter the best checkpoint.
             best, best_state, stale = validation_loss, deepcopy(model.state_dict()), 0
         else:
             stale += 1
