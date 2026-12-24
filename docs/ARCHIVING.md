@@ -15,7 +15,7 @@ The article DOI `10.1049/aie2.70011` identifies the related publication, not the
 
 ## Exact source snapshot
 
-The archive contains the 18 tracked files at commit [`416c34e43046a4905cdb435c8138d6d9f5b70414`](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/tree/416c34e43046a4905cdb435c8138d6d9f5b70414), which is the target of tag `v0.1.0`.
+The archive contains the 18 tracked files at commit `416c34e43046a4905cdb435c8138d6d9f5b70414`, which is the target of tag `v0.1.0`.
 
 - Filename: `load-forecasting-benchmark-v0.1.0.zip`
 - Size: **24,381 bytes**
