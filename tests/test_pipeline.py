@@ -12,6 +12,7 @@ from load_forecasting.run import benchmark, main
 
 def write_eia(directory, days=12):
     rows = []
+    # Matching timestamps and distinct demand ranges expose accidental joins across authorities.
     for date in pd.date_range("2021-01-01", periods=days):
         for authority, offset in [("TEST", 100), ("OTHER", 10_000)]:
             for hour in range(1, 25):
