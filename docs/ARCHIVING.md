@@ -6,7 +6,7 @@
 - Authors, in citation order: **Lei Xing; Zohreh Kaheh**
 - Version: **0.1.0**
 - Release and archive publication date: **13 October 2026**
-- [GitHub release](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/releases/tag/v0.1.0)
+- GitHub tag `v0.1.0` · [Verification record](VALIDATION.md)
 - [Zenodo record](https://zenodo.org/records/23335492)
 - Version DOI: [10.5281/zenodo.23335492](https://doi.org/10.5281/zenodo.23335492)
 - Concept DOI: [10.5281/zenodo.23335491](https://doi.org/10.5281/zenodo.23335491)
@@ -28,7 +28,7 @@ The archive retains its original `CITATION.cff`, README and rights documentation
 
 ## Verification scope
 
-[GitHub Actions run 38361500414](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/runs/38361500414) passed 12 tests and completed the synthetic command-line run for all nine predictors at the archived commit.
+GitHub Actions run `38361500414` passed 12 tests and completed the synthetic command-line run for all nine predictors at the archived commit.
 
 Earlier historical-data execution is documented in [VALIDATION.md](VALIDATION.md); it was not repeated during DOI registration. Execution checks do not establish exact paper reproduction or operational readiness.
 

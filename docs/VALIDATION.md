@@ -30,7 +30,7 @@ Verification used Python 3.12.14 on Linux x86-64 CPU with the package versions p
 
 The CI-equivalent one-epoch synthetic command also completed in the fresh environment. `CITATION.cff` passed the Citation File Format 1.2.0 schema validator. Relative documentation links and the 18-file distribution were checked; no raw CSVs, PDFs, generated models, personal machine paths or common credential patterns were found.
 
-Remote test results are recorded in [GitHub Actions](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/workflows/tests.yml); the README badge shows the workflow status. The original R/TensorFlow scripts, weather/IPMAN integration, TFT experiments, multi-step forecasting and exact paper reproduction are not included in the verified scope.
+The [test workflow](../.github/workflows/tests.yml) defines the automated checks. The README badge shows their current status. The original R/TensorFlow scripts, weather/IPMAN integration, TFT experiments, multi-step forecasting and exact paper reproduction are not included in the verified scope.
 
 The publication DOI in the citation metadata is a related-article reference, not a software DOI. No software license or DOI deposit was created by the original preparation step.
 

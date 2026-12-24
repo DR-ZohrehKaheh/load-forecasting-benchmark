@@ -1,6 +1,6 @@
 # Short-Term Load Forecasting Benchmark
 
-[![Tests](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/workflows/tests.yml/badge.svg)](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/workflows/tests.yml)
+[![Tests](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/actions/workflows/tests.yml/badge.svg)](.github/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23335492.svg)](https://doi.org/10.5281/zenodo.23335492)
 
 This Python benchmark compares nine ways to forecast hourly electricity demand for one balancing authority. All predictors use the same target timestamps and can use observations only from before the target hour. The comparison asks whether tree ensembles or sequence models improve on persistence and daily or weekly seasonal forecasts.
@@ -79,7 +79,7 @@ See [METHODS.md](docs/METHODS.md) and [VALIDATION.md](docs/VALIDATION.md) for th
 
 Please cite both authors in this order: **Lei Xing and Zohreh Kaheh**. [AUTHORS.md](AUTHORS.md) describes the original undergraduate contribution and Dr Kaheh's supervision, teaching of the concepts and methodology, guidance of the initial implementation, and contributions to code improvement and validation.
 
-Software version **0.1.0**, released on **13 October 2026**, is preserved in [Zenodo](https://zenodo.org/records/23335492) and corresponds to the [GitHub release](https://github.com/DR-ZohrehKaheh/load-forecasting-benchmark/releases/tag/v0.1.0).
+Software version **0.1.0**, released on **13 October 2026**, is preserved in [Zenodo](https://zenodo.org/records/23335492). See the [verification record](docs/VALIDATION.md) for the published test results.
 
 - **Version DOI:** [10.5281/zenodo.23335492](https://doi.org/10.5281/zenodo.23335492) — identifies this specific archived software release.
 - **Concept DOI:** [10.5281/zenodo.23335491](https://doi.org/10.5281/zenodo.23335491) — identifies the software across archived versions and resolves to the latest version.
