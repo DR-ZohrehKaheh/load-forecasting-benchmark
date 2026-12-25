@@ -9,6 +9,16 @@ Lei Xing wrote the original undergraduate project under Dr Zohreh Kaheh’s supe
 
 [Run the synthetic demo](#quick-start-without-research-data) · [Use EIA data](#run-with-locally-held-eia-files) · [Validation record](docs/VALIDATION.md) · [Citation](#attribution-and-citation)
 
+## Synthetic comparison
+
+![First 72 test hours of artificial demand with a tree ensemble and weekly baseline](docs/load-comparison.svg)
+
+For this demonstration, all nine predictors shared 576 synthetic test hours. The chart shows the first 72. Mean absolute error over the full synthetic test split was 7.94 MW for the tree ensemble, 9.41 MW for the weekly baseline and 21.48 MW for persistence. The synthetic pattern favours methods that exploit seasonality. This comparison cannot determine which model will perform best on a real grid.
+
+Reproduce this figure’s inputs with `python -m load_forecasting.run --demo --seed 42 --epochs 2 --trees 100 --output-dir outputs/preview`. Use the test rows in `metrics.csv` and the series in `test_predictions.csv`. Two epochs are sufficient for an execution example only.
+
+The [separate PJM verification](docs/VALIDATION.md) evaluated the same nine predictors on 4,224 common test hours. The [related article](https://doi.org/10.1049/aie2.70011) has its own experimental design.
+
 ## Models and evaluation
 
 | Model | Input representation |
