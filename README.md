@@ -9,6 +9,12 @@ Lei Xing wrote the original undergraduate project under Dr Zohreh Kaheh’s supe
 
 [Run the synthetic demo](#quick-start-without-research-data) · [Use EIA data](#run-with-locally-held-eia-files) · [Validation record](docs/VALIDATION.md) · [Citation](#attribution-and-citation)
 
+## From peak demand to hourly forecasts
+
+At Niroo Research Institute, Dr Kaheh worked on peak-load forecasting and demand drivers for Tehran’s distribution network. Here the task is different. Given the observations available before each target hour, how much does a more complex model improve on last week’s load at the same hour?
+
+The [earlier energy projects](https://dr-zohrehkaheh.github.io/research.html#peak-load) provide professional context. Lei Xing and Zohreh Kaheh’s [related paper](https://doi.org/10.1049/aie2.70011) studies fair benchmarking. The comparison below uses this repository’s synthetic data and settings. The historical check uses PJM data. Neither uses Tehran data or reproduces the article’s reported estimates.
+
 ## Synthetic comparison
 
 ![First 72 test hours of artificial demand with a tree ensemble and weekly baseline](docs/load-comparison.svg)
